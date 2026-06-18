@@ -1,0 +1,15 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment file - contains API key
+.env
+
+# Output files - generated automatically
+output/
+
+# Log files - generated automatically
+logs/
+
+# Test files
+test_*.csv
